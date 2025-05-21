@@ -1,1 +1,1 @@
-customer footer
+Larus Vario Frontend
