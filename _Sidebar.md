@@ -1,3 +1,3 @@
 # Larus Vario Installation and Operation Manual
 
-[Safety]: wiki/Safety.md "test"
+[Safety]: (CsvToSepaDD/blob/wiki/Safety.md)
