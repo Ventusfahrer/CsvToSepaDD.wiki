@@ -1,3 +1,3 @@
 # Larus Vario Installation and Operation Manual
 
-[Safety](../../wiki/Safety.md)
+[Safety](https://github.com/Ventusfahrer/CsvToSepaDD/wiki/Safety/Safety.md)
