@@ -1,1 +1,1 @@
-[test](https://github.com/Ventusfahrer/CsvToSepaDD/wiki/Larus-Vario-Installation-and-Configuration-Manual=
+[test](https://github.com/Ventusfahrer/CsvToSepaDD/wiki/Larus-Vario-Installation-and-Configuration-Manual)
