@@ -10,3 +10,7 @@ The LARUS Vario Display as well as its accessories are warranted to be free from
 ## Conventions and Pictograph Definitions
 The safety instructions in SteFly operating manuals are the result of risk evaluations and hazard analyses. In this document, the following hazard levels and information are considered:
 
+| | |
+|--------------------------|-----------------------------------------------------------------------------------------------------------|
+![Warning](https://github.com/user-attachments/assets/d4d53fa4-362f-43d1-a31f-d700677334a2)| Pay special attention to critical notes marked with a yellow caution symbol, because non-observance may result in damage or any other critical situation. |
+![RedCaution](https://github.com/user-attachments/assets/dbb8a408-9f9d-458d-a264-9feea949df0b)| A red caution symbol signalizes that non-observance may result in injuries. |
